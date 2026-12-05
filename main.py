@@ -12,9 +12,9 @@ def getValue(color: str) -> int:
 
 def showRGB(red: int, green: int, blue: int) -> None:
     print("RGB Details:")
-    print(f"- Red {red}")
-    print(f"- Green {green}")
-    print(f"- Blue {blue}")
+    print(f"- Red {red} ({red:08b})")
+    print(f"- Green {green} ({green:08b})")
+    print(f"- Blue {blue} ({blue:08b})")
     print(f"- Hex #{red:02x}{green:02x}{blue:02x}")
     return None
 
